@@ -39,6 +39,8 @@ I enjoy understanding how an application works behind the scenes—from database
 
 A full-stack e-commerce application built with **Laravel and React + TypeScript**. The project focuses on implementing real application workflows and keeping backend business rules separate from the user interface.
 
+**Live Demo:** [View the E-commerce Application](https://ecommerce-frontend-nine-pearl.vercel.app/)
+
 **Backend work**
 - REST APIs with Laravel and Sanctum authentication.
 - Role-based access for admin, vendor, and customer workflows.
